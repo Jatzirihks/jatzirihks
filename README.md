@@ -3,12 +3,12 @@
 Mi nombre es Jatziri, soy de la CDMX, y soy programador web 
 
 * Actualmente busco mi primer oportunidad de trabajo.
-* Tengo un nivel de ingles basico.
-* Puedo manejar diferentes lenguajes de programacion 
+* Tengo un nivel de ingles A2.
+* Puedo manejar diferentes lenguajes de programacion.
 
 ## Habilidades
 
-* Manejo lenguajes como python, java, js, c++, html
+* Manejo lenguajes como java, js, c++, html
 * Tengo conocimiento en administracion de base de datos en MariaDB, MySQL, y Oracle
 * Tengo practica en el desarrollo de aplicaciones Android
 * Tengo conocimientos de redes y telecomunicaciones ademas de ponchado y enrrutamiento.
